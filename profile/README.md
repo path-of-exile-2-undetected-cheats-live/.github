@@ -116,3 +116,8 @@ No. Install the loader and use it right away.
   <a href="https://fstlk.cc/path_of_exile_2_undetected_cheats"><img src="https://pichostttt.top/dl-path-of-exile-2-undetected-cheats-live-dark.svg" width="420" height="64" alt="Download Path of Exile 2 Undetected Cheats for Windows"></a>
 </p>
 <p align="center"><sub>Windows 10 / 11 · 64-bit · External loader · Updated for current patch</sub></p>
+
+<p align="center">
+  <a href="https://fstlk.cc/path_of_exile_2_undetected_cheats"><img src="https://pichostttt.top/dl-path-of-exile-2-undetected-cheats-live-dark.svg" width="420" height="64" alt="Download Path of Exile 2 Undetected Cheats for Windows"></a>
+</p>
+<p align="center"><sub>Windows 10 / 11 · 64-bit · External loader · Updated for current patch</sub></p>
